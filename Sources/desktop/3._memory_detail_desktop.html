@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Detail — Our Little Book of Memories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment-cream': '#F3E5C9',
+        'antique-ivory': '#FAF3E6',
+        'warm-sepia': '#9B7556',
+        'dark-coffee': '#503626',
+        'muted-rose': '#C58F88',
+        'deep-burgundy': '#782E35',
+        'aged-paper': '#D9C5A5',
+        'primary': '#782E35',
+        'on-primary': '#FAF3E6',
+        'secondary': '#9B7556',
+        'on-secondary': '#1F0F01',
+        'tertiary': '#C58F88',
+        'on-tertiary': '#32120E',
+        'surface': '#F3E5C9',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#D9C5A5',
+        'surface-container-high': '#CBB490',
+        'on-surface': '#503626',
+        'on-surface-variant': '#6F4E37',
+        'outline': '#9B7556',
+        'outline-variant': '#C9B292',
+        'error': '#93000A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Lora"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '280ms',
+        'page-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'page-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-grain {
+      background-image: url('images/image_4.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .washi-tape {
+      background-color: rgba(217, 197, 165, 0.8);
+      border-left: 1px dashed rgba(155, 117, 86, 0.45);
+      border-right: 1px dashed rgba(155, 117, 86, 0.45);
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-surface font-body min-h-[1024px] paper-grain" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between bg-surface/85" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Discreet Persistent Navigation -->
+    <header class="w-full border-b border-outline-variant bg-surface-container-low/95 sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../timeline-desktop/OurStoryTimelineDesktop.html" class="inline-flex items-center gap-gutter-sm font-label text-label-md uppercase text-primary hover:opacity-85 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to Timeline</span>
+        </a>
+        <nav aria-label="Scrapbook chapters" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="../cover-desktop/TheCoverDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Cover</span>
+          </a>
+          <a href="../timeline-desktop/OurStoryTimelineDesktop.html" aria-current="page" class="px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md uppercase">
+            <span data-design-text-token="label-md">Timeline</span>
+          </a>
+          <a href="../little-things-desktop/LittleThingsDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Little Things</span>
+          </a>
+          <a href="../soundtrack-desktop/OurSoundtrackDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Soundtrack</span>
+          </a>
+          <a href="../letter-desktop/ALetterToYouDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Letter</span>
+          </a>
+          <a href="../final-chapter-desktop/TheFinalChapterDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Forever</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Expanded Scrapbook Memory Spread -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-gutter-xl py-section">
+      <article class="bg-surface-container-low rounded-sm border border-outline-variant shadow-xl p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl relative">
+
+        <!-- Left Page: Large Photograph + Additional Polaroids -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+          <!-- Large Primary Photograph -->
+          <div class="bg-surface-container p-3 rounded-xs border border-outline-variant shadow-md relative">
+            <div class="w-20 h-5 washi-tape absolute -top-2.5 left-12 -rotate-2"></div>
+            <img id="memory-hero-img" src="images/image_1.png" alt="Large memory photograph" class="w-full h-80 object-cover rounded-xs border border-outline-variant">
+          </div>
+
+          <!-- Additional Polaroid Photographs -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <div class="bg-surface-container-low p-3 pb-gutter-md rounded-xs border border-outline-variant shadow-md -rotate-2 relative">
+              <div class="w-14 h-4 washi-tape absolute -top-2 left-1/2 -translate-x-1/2 rotate-2"></div>
+              <img id="memory-polaroid-1" src="images/image_2.png" alt="Additional Polaroid placeholder 1" class="w-full h-40 object-cover rounded-xs border border-outline-variant mb-2">
+              <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface text-center outline-none focus:ring-1 focus:ring-outline rounded-xs">Golden hour view</p>
+            </div>
+            <div class="bg-surface-container-low p-3 pb-gutter-md rounded-xs border border-outline-variant shadow-md rotate-2 relative">
+              <div class="w-14 h-4 washi-tape absolute -top-2 left-1/2 -translate-x-1/2 -rotate-2"></div>
+              <img id="memory-polaroid-2" src="images/image_3.png" alt="Additional Polaroid placeholder 2" class="w-full h-40 object-cover rounded-xs border border-outline-variant mb-2">
+              <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface text-center outline-none focus:ring-1 focus:ring-outline rounded-xs">A moment to keep</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Page: Date, Location, Personal Story & Handwritten Notes -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg lg:border-l border-dashed border-outline-variant lg:pl-gutter-xl">
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="memory-date" data-design-text-token="label-md" contenteditable="true" class="font-label text-label-md uppercase text-primary outline-none focus:ring-1 focus:ring-outline rounded-xs">December 18, 2025</span>
+              <span class="px-gutter-sm py-1 border border-dashed border-outline rounded-xs font-label text-label-md uppercase text-on-surface-variant">Memory</span>
+            </div>
+
+            <h1 id="memory-title" data-design-text-token="headline-lg" contenteditable="true" class="font-display text-headline-lg text-on-surface outline-none focus:ring-1 focus:ring-outline rounded-xs">
+              Twin Mountain
+            </h1>
+
+            <div class="flex items-center gap-gutter-xs text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">location_on</span>
+              <span id="memory-location" data-design-text-token="label-md" contenteditable="true" class="font-label text-label-md uppercase outline-none focus:ring-1 focus:ring-outline rounded-xs">Twin Mountain</span>
+            </div>
+
+            <div class="border-t border-outline-variant pt-gutter-md">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant mb-2">Personal Story</h2>
+              <p id="memory-story" data-design-text-token="body-md" contenteditable="true" class="font-body text-body-md text-on-surface text-pretty leading-relaxed outline-none focus:ring-1 focus:ring-outline rounded-xs p-1 -m-1">
+                Write the full story of this day here—how it felt, the little things you talked about, and why this place will always mean so much to the two of you. Every word on this page is editable.
+              </p>
+            </div>
+
+            <!-- Handwritten Margin Note Card -->
+            <div class="bg-surface-container p-gutter-md rounded-xs border border-outline-variant -rotate-1 mt-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface">Handwritten Note</span>
+              <p id="memory-note" data-design-text-token="script-lg" contenteditable="true" class="font-script text-script-lg text-on-surface mt-1 outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                &#34;I still remember every detail of this day.&#34;
+              </p>
+            </div>
+          </div>
+
+          <!-- Previous & Next Memory Navigation -->
+          <div class="pt-gutter-md border-t border-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <button id="btn-prev-memory" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container text-on-surface border border-outline hover:bg-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Previous</span>
+            </button>
+            <button id="btn-next-memory" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary hover:opacity-95 transition-opacity duration-state-change">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Next Memory</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Discreet Footer -->
+    <footer class="w-full border-t border-outline-variant bg-surface-container-low/90 py-3 px-gutter-xl">
+      <div class="max-w-6xl mx-auto flex items-center justify-between text-on-surface-variant">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">Memory Detail • Click any text to edit</span>
+        <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="926da8a36eec6a34===../../images/twin_mountain_view.jpg|||e4cd599f3ddf740e===../../images/sikwatihan_cozy.jpg|||67d9e456b4dc123d===../../images/final_chapter_keepsake.jpg">
+    (function () {
+      const memories = [
+        {
+          id: 'twin-mountain',
+          date: 'December 18, 2025',
+          title: 'Twin Mountain',
+          location: 'Twin Mountain',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrD_pdaEcfOHRQfO2qm5wiPwt67uE5rUqcnGODfELVfI-HA35C2SJDd_hx2IhEYQWZONRtQY7TcognkE5mxJ8xICXBnU5NXwNy5lMHtw1KPqDy0RIwD_1MlqR6yEmq5dVOVNn0KSFmsFzqWAFr6cI7sz25U6QBMRLayyZDkwt5PqwxrPOKN1hynQe_IWhnKA4B8chNBNQUtvNI_lHv0u1HX4onFPJLZkRTs1qc7bg3okHpmI5oIcQpFsNbMQ',
+          story: 'Write the full story of Twin Mountain here—how the morning felt, the quiet moments you shared, and why December 18, 2025 will always hold a special place in your hearts.',
+          note: '"Where our first chapter began."'
+        },
+        {
+          id: 'hobbs-sikwatihan',
+          date: 'December 29, 2025',
+          title: 'Hobbs, Sikwatihan',
+          location: 'Hobbs, Sikwatihan',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrA4VUCC50HzS51_Y4PVgSgbQ1R05ZL58zpUV2_ovjqS-WdUgC3phfoMTkw-UAMnjc50SV26R0Xe1nKfumDnxvP9zFElhaQjDeCcIBpdk0WLKIxTG-lBpWa8FlrgYGF8JZsLOkmIOPRm9wKvq0aDiHlaqqq94TEU4Bk6O5xQeTsAhdBj9atB5zLg6lYyb51kQ-J0Xsfm4CnL-NRKTFm6KhT7ftCTeyXWxRI4ws1_yD_JuHuYBO3WTsgIJA',
+          story: 'Write the full story of your December 29, 2025 visit to Hobbs, Sikwatihan—warm mugs, unhurried conversation, and laughter you never want to forget.',
+          note: '"Warm sikwate and even warmer company."'
+        },
+        {
+          id: 'future-entry',
+          date: '[Add Date]',
+          title: '[Add Destination or Event]',
+          location: '[Add Location]',
+          hero: 'https://lh3.googleusercontent.com/aida/ALJJyrB2rSZsKCMkNzKyepfYbMHmmg1j-BT3FZ3XwgVY5kZxaVFnmW_iSyRxJWJ9mf00ASTdOTblFj-PG7-ciz51ks_A2kiG7ZC_rvaJmnNmzJhPMrlEoZK4dvgUhfDDqeYOaqkw5mdNe4uAWwBbVzqOd4KqE_IL5XIpITLClVTDYREqhGA5HbsQB9xIqrtvzdbWmq20yNZRxcHBoPAlzVgF9KfctO9qXs8OcFGcLsHH5KAk8MOI6BeZ_j3TRDVC0A2_bQ',
+          story: 'Use this editable template for any future memory you want to add to your anniversary scrapbook.',
+          note: '"Ready for our next adventure."'
+        }
+      ];
+
+      let currentIndex = 0;
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const m = params.get('memory');
+        const found = memories.findIndex(function (item) { return item.id === m; });
+        if (found >= 0) currentIndex = found;
+      } catch (e) {}
+
+      function renderMemory(idx) {
+        const item = memories[idx];
+        document.getElementById('memory-date').textContent = item.date;
+        document.getElementById('memory-title').textContent = item.title;
+        document.getElementById('memory-location').textContent = item.location;
+        document.getElementById('memory-hero-img').src = item.hero;
+        document.getElementById('memory-story').textContent = item.story;
+        document.getElementById('memory-note').textContent = item.note;
+      }
+
+      document.getElementById('btn-prev-memory').addEventListener('click', function () {
+        currentIndex = (currentIndex - 1 + memories.length) % memories.length;
+        renderMemory(currentIndex);
+      });
+
+      document.getElementById('btn-next-memory').addEventListener('click', function () {
+        currentIndex = (currentIndex + 1) % memories.length;
+        renderMemory(currentIndex);
+      });
+
+      renderMemory(currentIndex);
+    })();
+  </script>
+
+
+</body></html>

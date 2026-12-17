@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter to You — Our Little Book of Memories (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment-cream': '#F3E5C9',
+        'antique-ivory': '#FAF3E6',
+        'warm-sepia': '#9B7556',
+        'dark-coffee': '#503626',
+        'muted-rose': '#C58F88',
+        'deep-burgundy': '#782E35',
+        'aged-paper': '#D9C5A5',
+        'primary': '#782E35',
+        'on-primary': '#FAF3E6',
+        'secondary': '#9B7556',
+        'on-secondary': '#1F0F01',
+        'tertiary': '#C58F88',
+        'on-tertiary': '#32120E',
+        'surface': '#F3E5C9',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#D9C5A5',
+        'surface-container-high': '#CBB490',
+        'on-surface': '#503626',
+        'on-surface-variant': '#6F4E37',
+        'outline': '#9B7556',
+        'outline-variant': '#C9B292',
+        'error': '#93000A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Lora"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '280ms',
+        'page-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'page-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-grain {
+      background-image: url('images/image_1.png');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-surface font-body min-h-[884px] paper-grain" data-stitch-vh="min-h-[884px]===min-h-screen">
+  <div class="min-h-[884px] flex flex-col justify-between bg-surface/85" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Discreet Header -->
+    <header class="w-full border-b border-outline-variant bg-surface-container-low/95 sticky top-0 z-30">
+      <div class="px-gutter-md py-2.5 flex items-center justify-between gap-gutter-sm">
+        <a href="../cover-mobile/TheCoverMobile.html" class="font-display text-headline-sm text-on-surface flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="headline-sm">Our Little Book</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle chapters menu" class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" hidden aria-label="Scrapbook chapters" class="px-gutter-md pb-gutter-md flex flex-col gap-gutter-xs border-t border-outline-variant pt-gutter-sm">
+        <a href="../cover-mobile/TheCoverMobile.html" class="px-gutter-md py-2 rounded-full text-on-surface-variant font-label text-label-md uppercase">Cover</a>
+        <a href="../timeline-mobile/OurStoryTimelineMobile.html" class="px-gutter-md py-2 rounded-full text-on-surface-variant font-label text-label-md uppercase">Timeline</a>
+        <a href="../little-things-mobile/LittleThingsMobile.html" class="px-gutter-md py-2 rounded-full text-on-surface-variant font-label text-label-md uppercase">Little Things</a>
+        <a href="../soundtrack-mobile/OurSoundtrackMobile.html" class="px-gutter-md py-2 rounded-full text-on-surface-variant font-label text-label-md uppercase">Soundtrack</a>
+        <a href="ALetterToYouMobile.html" aria-current="page" class="px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-md uppercase">Letter</a>
+        <a href="../final-chapter-mobile/TheFinalChapterMobile.html" class="px-gutter-md py-2 rounded-full text-on-surface-variant font-label text-label-md uppercase">Forever</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-xl">
+      <div class="bg-surface-container rounded-sm border border-outline-variant shadow-lg p-gutter-sm">
+        <article class="bg-surface-container-low rounded-xs border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm border-b border-dashed border-outline-variant pb-gutter-md">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Keepsake Letter</span>
+              <h1 data-design-text-token="headline-lg-mobile" class="font-script text-headline-lg-mobile text-on-surface mt-1">
+                A Letter from My Heart
+              </h1>
+            </div>
+            <div class="w-12 h-12 rounded-full bg-primary text-on-primary border-2 border-dashed border-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </div>
+          </div>
+
+          <div contenteditable="true" aria-label="Editable anniversary letter" class="min-h-[300px] font-body text-body-md text-on-surface leading-relaxed outline-none">
+            <p class="mb-4">My Dearest,</p>
+            <p class="mb-4">
+              Tap here to write your personal first-anniversary letter. Share your favorite moments, gratitude, and hopes for the years ahead.
+            </p>
+            <p class="mb-4">[Write your personal letter here...]</p>
+            <p class="font-script text-script-lg text-on-surface mt-6">Forever yours,</p>
+            <p class="font-script text-script-lg text-primary">[Your Name]</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="w-full border-t border-outline-variant bg-surface-container-low/90 py-3 px-gutter-md flex items-center justify-between text-on-surface-variant">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm">Tap stationery to edit</span>
+      <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface-variant">
+        <span>Back to Top</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+      </a>
+    </footer>
+
+  </div>
+  <script>
+    document.getElementById('mobile-menu-btn').addEventListener('click', function () {
+      var nav = document.getElementById('mobile-nav');
+      nav.hidden = !nav.hidden;
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Book of Memories — The Cover</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment-cream': '#F3E5C9',
+        'antique-ivory': '#FAF3E6',
+        'warm-sepia': '#9B7556',
+        'dark-coffee': '#503626',
+        'muted-rose': '#C58F88',
+        'deep-burgundy': '#782E35',
+        'aged-paper': '#D9C5A5',
+        'primary': '#782E35',
+        'on-primary': '#FAF3E6',
+        'secondary': '#9B7556',
+        'on-secondary': '#1F0F01',
+        'tertiary': '#C58F88',
+        'on-tertiary': '#32120E',
+        'surface': '#F3E5C9',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#D9C5A5',
+        'surface-container-high': '#CBB490',
+        'on-surface': '#503626',
+        'on-surface-variant': '#6F4E37',
+        'outline': '#9B7556',
+        'outline-variant': '#C9B292',
+        'error': '#93000A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Lora"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '280ms',
+        'page-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'page-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-grain {
+      background-image: url('images/image_4.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .washi-tape {
+      background-color: rgba(217, 197, 165, 0.78);
+      border-left: 1px dashed rgba(155, 117, 86, 0.45);
+      border-right: 1px dashed rgba(155, 117, 86, 0.45);
+    }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-6px) rotate(1deg); }
+    }
+    .float-slow {
+      animation: gentleFloat 6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-slow { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] paper-grain" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between bg-surface/85" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Discreet Persistent Navigation -->
+    <header class="w-full border-b border-outline-variant bg-surface-container-low/90 sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="TheCoverDesktop.html" class="font-display text-headline-sm text-on-surface flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="headline-sm">Our Little Book</span>
+        </a>
+        <nav aria-label="Scrapbook chapters" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="TheCoverDesktop.html" aria-current="page" class="px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md uppercase">
+            <span data-design-text-token="label-md">Cover</span>
+          </a>
+          <a href="../timeline-desktop/OurStoryTimelineDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Timeline</span>
+          </a>
+          <a href="../little-things-desktop/LittleThingsDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Little Things</span>
+          </a>
+          <a href="../soundtrack-desktop/OurSoundtrackDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Soundtrack</span>
+          </a>
+          <a href="../letter-desktop/ALetterToYouDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Letter</span>
+          </a>
+          <a href="../final-chapter-desktop/TheFinalChapterDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Forever</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Scrapbook Cover Composition -->
+    <main class="flex-1 flex items-center justify-center px-gutter-xl py-section overflow-hidden">
+      <div class="max-w-6xl w-full grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center relative">
+
+        <!-- Left Collage Column: Polaroid 1 + Dried Flowers + Keepsake Tag -->
+        <div class="lg:col-span-3 flex flex-col items-center gap-gutter-xl relative">
+          <!-- Polaroid 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-60 bg-surface-container-low p-3 pb-gutter-lg rounded-xs border border-outline-variant shadow-lg -rotate-6 hover:rotate-0 transition-transform duration-card-lift ease-card-lift relative">
+            <div class="w-16 h-5 washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 rotate-2"></div>
+            <img src="images/image_1.png" alt="Replaceable Polaroid placeholder of mountain sunrise" class="w-full h-48 object-cover rounded-xs border border-outline-variant mb-3">
+            <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface text-center outline-none focus:ring-1 focus:ring-outline rounded-xs">Together...</p>
+          </article>
+
+          <!-- Dried Flowers & Kraft Tag -->
+          <div class="relative flex flex-col items-center float-slow">
+            <img src="images/image_2.png" alt="Pressed dried pink roses and baby&#39;s breath" class="w-40 h-40 object-cover rounded-full border-2 border-outline-variant shadow-md">
+            <div class="-mt-6 bg-surface-container px-gutter-md py-3 rounded-sm border border-outline shadow-md -rotate-3 max-w-[200px] text-center">
+              <p data-design-text-token="script-md" class="font-script text-script-md text-on-surface leading-tight">I thank God He led me to you.</p>
+              <svg class="w-4 h-4 mx-auto mt-1 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path style="transform-box: fill-box; transform-origin: center;" d="M12 21s-6.5-4.35-9-8.5C1 9 3 5 6.5 5c2.1 0 3.8 1.2 5.5 3.1C13.7 6.2 15.4 5 17.5 5 21 5 23 9 21 12.5c-2.5 4.15-9 8.5-9 8.5z"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Parchment Sheet: Main Cover Title & CTA -->
+        <section class="lg:col-span-6 relative">
+          <!-- Layered Aged Paper Backing -->
+          <div class="bg-surface-container rounded-sm border border-outline-variant shadow-xl p-gutter-md sm:p-gutter-xl rotate-1">
+            <div class="bg-surface-container-low rounded-xs border border-outline-variant shadow-inner px-gutter-md sm:px-gutter-xl py-12 -rotate-1 text-center flex flex-col items-center gap-gutter-md relative">
+
+              <!-- Top Floral Accent Badge -->
+              <div class="flex items-center gap-gutter-sm text-on-surface-variant">
+                <span class="w-10 h-px bg-outline"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Our First Anniversary</span>
+                <span class="w-10 h-px bg-outline"></span>
+              </div>
+
+              <!-- Main Title -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface text-balance">
+                Our Little Book of Memories
+              </h1>
+
+              <!-- Hand-drawn Heart Flourish -->
+              <div class="flex items-center justify-center gap-gutter-md w-full max-w-xs" aria-hidden="true">
+                <span class="flex-1 h-px bg-outline"></span>
+                <svg class="w-6 h-6 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 20.5s-6-4.2-8.5-8C1.7 9.4 3.5 5.5 6.8 5.5c2 0 3.6 1.1 5.2 2.9 1.6-1.8 3.2-2.9 5.2-2.9 3.3 0 5.1 3.9 3.3 7-2.5 3.8-8.5 8-8.5 8z"></path>
+                </svg>
+                <span class="flex-1 h-px bg-outline"></span>
+              </div>
+
+              <!-- Subtitle -->
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body italic text-body-lg text-on-surface text-pretty max-w-md">
+                A year of adventures, laughter, love, and us.
+              </p>
+
+              <!-- Date Range -->
+              <p data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-variant">
+                December 18, 2025 – December 18, 2026
+              </p>
+
+              <!-- Primary Burgundy Button -->
+              <div class="pt-gutter-md">
+                <a href="../timeline-desktop/OurStoryTimelineDesktop.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-primary text-on-primary border border-dashed border-outline-variant shadow-lg hover:opacity-95 active:scale-[0.99] transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-container-low">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md tracking-wide">Open Our Story</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+
+              <!-- Subtle Paper Plane Trail Decoration -->
+              <div class="pt-gutter-sm flex items-center gap-gutter-xs text-on-surface-variant" aria-hidden="true">
+                <span class="w-12 border-b border-dashed border-outline"></span>
+                <span class="material-symbols-outlined text-[18px] text-primary">favorite</span>
+                <span class="w-12 border-b border-dashed border-outline"></span>
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant">flight</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Collage Column: Postage Stamp Note + Polaroid 2 + Wax Seal -->
+        <div class="col-span-3 flex flex-col items-center gap-gutter-xl relative">
+          <!-- Vintage Postage Stamp Scrap -->
+          <div class="bg-surface-container px-gutter-lg py-gutter-md rounded-xs border border-outline-variant shadow-md rotate-3 relative max-w-[230px]">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <p data-design-text-token="script-md" class="font-script text-script-md text-on-surface leading-snug">
+                One year of memories.<br>One year together.
+              </p>
+              <div class="w-11 h-14 bg-surface-container-low border-2 border-dashed border-outline flex flex-col items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">1YR</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Polaroid 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-60 bg-surface-container-low p-3 pb-gutter-lg rounded-xs border border-outline-variant shadow-lg rotate-6 hover:rotate-0 transition-transform duration-card-lift ease-card-lift relative">
+            <div class="w-16 h-5 washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 -rotate-2"></div>
+            <img src="images/image_3.png" alt="Replaceable Polaroid placeholder of golden hour sunset" class="w-full h-48 object-cover rounded-xs border border-outline-variant mb-3">
+            <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface text-center leading-tight outline-none focus:ring-1 focus:ring-outline rounded-xs">And this is only the beginning of forever.</p>
+          </article>
+
+          <!-- Burgundy Wax Seal -->
+          <div class="self-end -mt-4 mr-4 w-14 h-14 rounded-full bg-primary text-on-primary shadow-md border-2 border-dashed border-outline-variant flex items-center justify-center float-slow" aria-hidden="true">
+            <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Discreet Footer -->
+    <footer class="w-full border-t border-outline-variant bg-surface-container-low/90 py-3 px-gutter-xl">
+      <div class="max-w-6xl mx-auto flex items-center justify-between text-on-surface-variant">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">Handcrafted First Anniversary Scrapbook • Dec 18, 2025 – Dec 18, 2026</span>
+        <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Top</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

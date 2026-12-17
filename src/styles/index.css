@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer components {
+  .paper-grain {
+    background-color: #f3e5c9;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/%3E%3C/svg%3E"),
+      linear-gradient(135deg, rgba(250, 243, 230, 0.55), rgba(217, 197, 165, 0.35));
+    background-size: 180px 180px, cover;
+    background-blend-mode: soft-light, normal;
+  }
+
+  .paper-grain-photo {
+    background-image: url('/images/paper-texture.jpg');
+    background-size: cover;
+    background-position: center;
+  }
+
+  .washi-tape {
+    background-color: rgba(217, 197, 165, 0.8);
+    border-left: 1px dashed rgba(155, 117, 86, 0.45);
+    border-right: 1px dashed rgba(155, 117, 86, 0.45);
+  }
+
+  .lined-stationery {
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 31px,
+      rgba(155, 117, 86, 0.22) 32px
+    );
+  }
+}
+
+@layer utilities {
+  @keyframes gentleFloat {
+    0%,
+    100% {
+      transform: translateY(0px) rotate(-2deg);
+    }
+    50% {
+      transform: translateY(-6px) rotate(1deg);
+    }
+  }
+
+  @keyframes heartPulse {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.12);
+    }
+  }
+
+  .float-slow {
+    animation: gentleFloat 6s ease-in-out infinite;
+  }
+
+  .heart-animate {
+    animation: heartPulse 2.4s ease-in-out infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .float-slow,
+    .heart-animate {
+      animation: none;
+    }
+
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

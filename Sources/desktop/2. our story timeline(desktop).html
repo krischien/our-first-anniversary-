@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story Timeline — Our Little Book of Memories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment-cream': '#F3E5C9',
+        'antique-ivory': '#FAF3E6',
+        'warm-sepia': '#9B7556',
+        'dark-coffee': '#503626',
+        'muted-rose': '#C58F88',
+        'deep-burgundy': '#782E35',
+        'aged-paper': '#D9C5A5',
+        'primary': '#782E35',
+        'on-primary': '#FAF3E6',
+        'secondary': '#9B7556',
+        'on-secondary': '#1F0F01',
+        'tertiary': '#C58F88',
+        'on-tertiary': '#32120E',
+        'surface': '#F3E5C9',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#D9C5A5',
+        'surface-container-high': '#CBB490',
+        'on-surface': '#503626',
+        'on-surface-variant': '#6F4E37',
+        'outline': '#9B7556',
+        'outline-variant': '#C9B292',
+        'error': '#93000A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Lora"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '280ms',
+        'page-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'page-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-grain {
+      background-image: url('images/image_4.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .washi-tape {
+      background-color: rgba(217, 197, 165, 0.8);
+      border-left: 1px dashed rgba(155, 117, 86, 0.45);
+      border-right: 1px dashed rgba(155, 117, 86, 0.45);
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-surface font-body min-h-[1024px] paper-grain" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between bg-surface/85" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Discreet Persistent Navigation -->
+    <header class="w-full border-b border-outline-variant bg-surface-container-low/95 sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../cover-desktop/TheCoverDesktop.html" class="font-display text-headline-sm text-on-surface flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="headline-sm">Our Little Book</span>
+        </a>
+        <nav aria-label="Scrapbook chapters" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="../cover-desktop/TheCoverDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Cover</span>
+          </a>
+          <a href="OurStoryTimelineDesktop.html" aria-current="page" class="px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md uppercase">
+            <span data-design-text-token="label-md">Timeline</span>
+          </a>
+          <a href="../little-things-desktop/LittleThingsDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Little Things</span>
+          </a>
+          <a href="../soundtrack-desktop/OurSoundtrackDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Soundtrack</span>
+          </a>
+          <a href="../letter-desktop/ALetterToYouDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Letter</span>
+          </a>
+          <a href="../final-chapter-desktop/TheFinalChapterDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Forever</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-xl py-section">
+      <!-- Chapter Header -->
+      <div class="text-center mb-16 flex flex-col items-center gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">Chapter I • Our Story Timeline</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-display text-headline-lg text-on-surface">
+          Every Memory Has a Story
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+          Select any entry to open its full scrapbook page, or click any caption to personalize your notes.
+        </p>
+      </div>
+
+      <!-- Vertical Chronological Timeline -->
+      <div class="relative">
+        <!-- Central Stitched Spine -->
+        <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 -translate-x-1/2 w-0 border-l-2 border-dashed border-outline" aria-hidden="true"></div>
+
+        <div class="flex flex-col gap-16">
+
+          <!-- Memory 1 (Left Card): December 18, 2025 — Twin Mountain -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-lg relative">
+            <div class="lg:col-span-5">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low p-gutter-lg rounded-sm border border-outline-variant shadow-lg -rotate-1 hover:rotate-0 transition-transform duration-card-lift ease-card-lift relative flex flex-col gap-gutter-md">
+                <div class="w-16 h-5 washi-tape absolute -top-2.5 left-8 -rotate-3"></div>
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">December 18, 2025</span>
+                    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">Twin Mountain</h2>
+                  </div>
+                  <span class="px-gutter-sm py-1 bg-surface-container-low border border-dashed border-outline rounded-xs font-label text-label-md uppercase text-on-surface shrink-0">18 DEC</span>
+                </header>
+
+                <div class="relative">
+                  <img src="images/image_1.png" alt="Replaceable photograph for Twin Mountain memory" class="w-full h-56 object-cover rounded-xs border border-outline-variant">
+                </div>
+
+                <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface-variant outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                  Add your handwritten caption for Twin Mountain here...
+                </p>
+
+                <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Click to open page</span>
+                  <a href="../memory-detail-desktop/MemoryDetailDesktop.html?memory=twin-mountain" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary text-body-sm font-body hover:opacity-95 transition-opacity duration-state-change">
+                    <span data-design-text-token="body-sm">Open Memory</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+
+            <!-- Timeline Spine Marker -->
+            <div class="hidden lg:flex lg:col-span-2 justify-center z-10">
+              <div class="w-10 h-10 rounded-full bg-primary text-on-primary border-2 border-surface-container-low shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+              </div>
+            </div>
+
+            <!-- Right Margin Note -->
+            <div class="lg:col-span-5 lg:pl-gutter-md">
+              <div class="bg-surface-container p-gutter-md rounded-xs border border-outline-variant rotate-1 max-w-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface">Chapter Start</span>
+                <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface mt-1 outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                  The day our first chapter began.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Memory 2 (Right Card): December 29, 2025 — Hobbs, Sikwatihan -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-lg relative">
+            <!-- Left Margin Note -->
+            <div class="lg:col-span-5 flex lg:justify-end lg:pr-gutter-md">
+              <div class="bg-surface-container p-gutter-md rounded-xs border border-outline-variant -rotate-2 max-w-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface">Keepsake Note</span>
+                <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface mt-1 outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                  Warm cups and quiet laughter together.
+                </p>
+              </div>
+            </div>
+
+            <!-- Timeline Spine Marker -->
+            <div class="hidden lg:flex lg:col-span-2 justify-center z-10">
+              <div class="w-10 h-10 rounded-full bg-primary text-on-primary border-2 border-surface-container-low shadow-md flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_cafe</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low p-gutter-lg rounded-sm border border-outline-variant shadow-lg rotate-1 hover:rotate-0 transition-transform duration-card-lift ease-card-lift relative flex flex-col gap-gutter-md">
+                <div class="w-16 h-5 washi-tape absolute -top-2.5 right-8 rotate-3"></div>
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">December 29, 2025</span>
+                    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">Hobbs, Sikwatihan</h2>
+                  </div>
+                  <span class="px-gutter-sm py-1 bg-surface-container-low border border-dashed border-outline rounded-xs font-label text-label-md uppercase text-on-surface shrink-0">29 DEC</span>
+                </header>
+
+                <div class="grid grid-cols-3 gap-gutter-sm">
+                  <img src="images/image_2.png" alt="Replaceable photograph for Hobbs, Sikwatihan memory" class="col-span-2 w-full h-52 object-cover rounded-xs border border-outline-variant">
+                  <img src="images/image_3.png" alt="Optional secondary Polaroid placeholder" class="col-span-1 w-full h-52 object-cover rounded-xs border border-outline-variant">
+                </div>
+
+                <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface-variant outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                  Add your handwritten caption for Hobbs, Sikwatihan here...
+                </p>
+
+                <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Click to open page</span>
+                  <a href="../memory-detail-desktop/MemoryDetailDesktop.html?memory=hobbs-sikwatihan" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-primary text-on-primary text-body-sm font-body hover:opacity-95 transition-opacity duration-state-change">
+                    <span data-design-text-token="body-sm">Open Memory</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Memory 3 (Left Card): Editable Future Memory Placeholder -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-lg relative">
+            <div class="lg:col-span-5">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low/90 p-gutter-lg rounded-sm border-2 border-dashed border-outline shadow-md flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <span data-design-text-token="label-md" contenteditable="true" class="font-label text-label-md uppercase text-primary outline-none focus:ring-1 focus:ring-outline rounded-xs">[Add Date]</span>
+                    <h2 data-design-text-token="headline-md" contenteditable="true" class="font-headline text-headline-md text-on-surface mt-1 outline-none focus:ring-1 focus:ring-outline rounded-xs">[Add Destination or Event]</h2>
+                  </div>
+                  <span class="px-gutter-sm py-1 bg-surface-container-low border border-dashed border-outline rounded-xs font-label text-label-md uppercase text-on-surface shrink-0">NEW</span>
+                </header>
+
+                <div class="w-full h-44 bg-surface-container rounded-xs border border-dashed border-outline flex flex-col items-center justify-center gap-gutter-xs text-on-surface">
+                  <span class="material-symbols-outlined text-[32px]" aria-hidden="true">add_photo_alternate</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Replaceable Photo Placeholder</span>
+                </div>
+
+                <p data-design-text-token="script-md" contenteditable="true" class="font-script text-script-md text-on-surface-variant outline-none focus:ring-1 focus:ring-outline rounded-xs">
+                  Click here to write your next memory caption...
+                </p>
+
+                <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Editable future entry</span>
+                  <a href="../memory-detail-desktop/MemoryDetailDesktop.html?memory=future-entry" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-surface-container text-on-surface border border-outline text-body-sm font-body font-semibold hover:bg-surface-container-high transition-colors duration-state-change">
+                    <span data-design-text-token="body-sm">Edit Template</span>
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+
+            <!-- Timeline Spine Marker -->
+            <div class="col-span-2 flex justify-center z-10">
+              <div class="w-10 h-10 rounded-full bg-surface-container-low text-primary border-2 border-dashed border-primary shadow-sm flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              </div>
+            </div>
+
+            <div class="col-span-5"></div>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Discreet Footer -->
+    <footer class="w-full border-t border-outline-variant bg-surface-container-low/90 py-3 px-gutter-xl">
+      <div class="max-w-6xl mx-auto flex items-center justify-between text-on-surface-variant">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">Every Memory Has a Story • Click any text to edit</span>
+        <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

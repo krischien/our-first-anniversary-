@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Final Chapter — Our Little Book of Memories</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment-cream': '#F3E5C9',
+        'antique-ivory': '#FAF3E6',
+        'warm-sepia': '#9B7556',
+        'dark-coffee': '#503626',
+        'muted-rose': '#C58F88',
+        'deep-burgundy': '#782E35',
+        'aged-paper': '#D9C5A5',
+        'primary': '#782E35',
+        'on-primary': '#FAF3E6',
+        'secondary': '#9B7556',
+        'on-secondary': '#1F0F01',
+        'tertiary': '#C58F88',
+        'on-tertiary': '#32120E',
+        'surface': '#F3E5C9',
+        'surface-container-low': '#FAF3E6',
+        'surface-container': '#D9C5A5',
+        'surface-container-high': '#CBB490',
+        'on-surface': '#503626',
+        'on-surface-variant': '#6F4E37',
+        'outline': '#9B7556',
+        'outline-variant': '#C9B292',
+        'error': '#93000A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'label': ['"Lora"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '1.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '280ms',
+        'page-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'page-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .paper-grain {
+      background-image: url('images/image_2.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .washi-tape {
+      background-color: rgba(217, 197, 165, 0.8);
+      border-left: 1px dashed rgba(155, 117, 86, 0.45);
+      border-right: 1px dashed rgba(155, 117, 86, 0.45);
+    }
+    @keyframes heartPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+    .heart-animate {
+      animation: heartPulse 2.4s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .heart-animate { animation: none; }
+    }
+  </style>
+</head>
+<body id="top" class="bg-surface text-on-surface font-body min-h-[1024px] paper-grain" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col justify-between bg-surface/85" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Discreet Persistent Navigation -->
+    <header class="w-full border-b border-outline-variant bg-surface-container-low/95 sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-xl py-3 flex items-center justify-between gap-gutter-md">
+        <a href="../cover-desktop/TheCoverDesktop.html" class="font-display text-headline-sm text-on-surface flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="headline-sm">Our Little Book</span>
+        </a>
+        <nav aria-label="Scrapbook chapters" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="../cover-desktop/TheCoverDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Cover</span>
+          </a>
+          <a href="../timeline-desktop/OurStoryTimelineDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Timeline</span>
+          </a>
+          <a href="../little-things-desktop/LittleThingsDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Little Things</span>
+          </a>
+          <a href="../soundtrack-desktop/OurSoundtrackDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Soundtrack</span>
+          </a>
+          <a href="../letter-desktop/ALetterToYouDesktop.html" class="px-gutter-md py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container font-label text-label-md uppercase transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Letter</span>
+          </a>
+          <a href="TheFinalChapterDesktop.html" aria-current="page" class="px-gutter-md py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md uppercase">
+            <span data-design-text-token="label-md">Forever</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-xl py-section flex items-center justify-center">
+      <section class="w-full bg-surface-container-low rounded-sm border border-outline-variant shadow-xl p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <!-- Final Romantic Photograph -->
+        <div class="lg:col-span-5">
+          <div class="bg-surface-container p-gutter-md pb-gutter-lg rounded-xs border border-outline-variant shadow-md -rotate-2 relative">
+            <div class="w-16 h-5 washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 rotate-2"></div>
+            <img src="images/image_1.png" alt="Final romantic keepsake photograph placeholder" class="w-full h-80 object-cover rounded-xs border border-outline-variant mb-gutter-sm">
+            <p data-design-text-token="script-md" class="font-script text-script-md text-on-surface text-center">December 18, 2026</p>
+          </div>
+        </div>
+
+        <!-- Exact Dedication Message & Animated Heart -->
+        <div class="lg:col-span-7 flex flex-col items-center text-center gap-gutter-lg px-gutter-lg">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">The Final Chapter</span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface">
+            To Be Continued...
+          </h1>
+
+          <!-- Subtle Animated Heart -->
+          <svg class="w-9 h-9 text-primary heart-animate" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path style="transform-box: fill-box; transform-origin: center;" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+          </svg>
+
+          <blockquote class="font-body text-body-lg text-on-surface leading-relaxed max-w-md text-pretty">
+            1 year of memories. 1 year together.<br>
+            I thank God He led me to you.<br>
+            These are our memories, but this is only the beginning of forever.
+          </blockquote>
+
+          <div class="pt-gutter-sm border-t border-dashed border-outline-variant w-48">
+            <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-primary">December 18, 2026</p>
+          </div>
+
+          <a href="../cover-desktop/TheCoverDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-surface-container text-on-surface border border-outline hover:bg-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">replay</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Return to Cover</span>
+          </a>
+        </div>
+
+      </section>
+    </main>
+
+    <!-- Discreet Footer -->
+    <footer class="w-full border-t border-outline-variant bg-surface-container-low/90 py-3 px-gutter-xl">
+      <div class="max-w-6xl mx-auto flex items-center justify-between text-on-surface-variant">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">Our Little Book of Memories • Forever Begins</span>
+        <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Back to Top</span>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
