@@ -9,10 +9,9 @@ import { WashiTape } from '@/components/ui/WashiTape';
 
 export function FinalChapter() {
   const siteUrl = useMemo(() => {
-    const fromEnv = import.meta.env.VITE_SITE_URL?.trim();
+    const fromEnv = import.meta.env.VITE_SITE_URL?.trim().replace(/\/$/, '');
     if (fromEnv) return fromEnv;
-    if (typeof window !== 'undefined') return window.location.origin;
-    return 'https://example.com';
+    return 'https://our-first-anniversary-sigma.vercel.app';
   }, []);
 
   return (
