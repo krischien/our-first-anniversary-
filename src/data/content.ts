@@ -34,14 +34,14 @@ export const siteContent = {
     eyebrowMobile: 'Vintage Audio',
     heading: 'Our Song, Our Story',
     nowPlaying: 'Now Playing',
-    songTitle: '[Anniversary Song Title]',
-    artist: '[Artist Name] • Local MP3 Placeholder (our-song.mp3)',
-    artistMobile: '[Artist Name] • our-song.mp3',
+    songTitle: 'One Year of Memories',
+    artist: 'MyEn',
+    artistMobile: 'MyEn',
     albumCaption: 'Side A • First Anniversary',
     message:
       'Every time this melody plays, it brings back the quiet evenings, long drives, and every moment we shared this past year. Replace the audio source with your own MP3 file whenever you are ready.',
     messageMobile:
-      'Replace our-song.mp3 with your anniversary song to play your memories together.',
+      'Every time this melody plays, it brings back the quiet evenings, long drives, and every moment we shared this past year. Replace the audio source with your own MP3 file whenever you are ready.',
     audioSrc: '/music/our-song.mp3',
     missingHint: 'Add our-song.mp3 to public/music to enable playback.',
   },
